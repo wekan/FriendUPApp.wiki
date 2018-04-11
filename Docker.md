@@ -2,4 +2,6 @@
 
 [`docker run` examples](https://github.com/wekan/wekan/wiki/Docker)
 
+[Wekan source code Friend branch](https://github.com/wekan/wekan/tree/friend)
+
 [Wekan REST API Docs](https://github.com/wekan/wekan/wiki/REST-API)
